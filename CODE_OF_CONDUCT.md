@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/BKnTsSKKygizktWEw">
+  <a href="https://share.google/YPMtz9lUK0fd72b1g">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-9F1239?style=for-the-badge&logo=google&labelColor=1C1917&color=5EEAD4" alt="Open the Guide" />
   </a>
 </div>
@@ -208,7 +208,7 @@ Ship to Docker or a VPS.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/BKnTsSKKygizktWEw">
+  <a href="https://share.google/YPMtz9lUK0fd72b1g">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-9F1239?style=for-the-badge&logo=google&labelColor=1C1917&color=5EEAD4" alt="Start the Guide" />
   </a>
 </div>
@@ -329,7 +329,7 @@ Yes — starts from bot creation.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/BKnTsSKKygizktWEw">
+  <a href="https://share.google/YPMtz9lUK0fd72b1g">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-9F1239?style=for-the-badge&logo=google&labelColor=1C1917&color=5EEAD4" alt="Open the Guide" />
   </a>
 </div>
